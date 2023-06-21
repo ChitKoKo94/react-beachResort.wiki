@@ -1,0 +1,3 @@
+Welcome to the react-beachResort wiki!
+
+Testing........
